@@ -39,6 +39,8 @@ Caroline was built as a demonstrator for [zmk-direct-ec](https://github.com/carr
 
 ## Build Guide
 
+[Find the Assembly Manual here.](https://carrefinho.pages.dev/caroline-manual/)
+
 ## Firmware
 
 ## Credits
