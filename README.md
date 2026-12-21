@@ -2,7 +2,7 @@
 
 # Caroline
 
-Caroline is a 36-key unibody split electrostatic capacitive (EC) keyboard featuring Direct EC: the key matrix is read directly by the microcontroller's ADC, without using any external components.
+Caroline is a 36-key unibody split electrostatic capacitive (EC) keyboard featuring Direct EC for matrix sensing.
 
 > Her name is Caroline. Remember that!
 
@@ -22,11 +22,11 @@ Caroline is a 36-key unibody split electrostatic capacitive (EC) keyboard featur
 
 ## Direct EC
 
-![Caroline PCB: sense and drive traces run straight from the EC pads to the XIAO, with no other components](docs/images/caroline-direct-ec.png)
+![Caroline PCB: sense and strobe traces run straight from the EC pads to the XIAO](docs/images/caroline-direct-ec.png)
 
-Conventional EC keyboards use an analog mux, op-amp, and integrating capacitor to scan the EC matrix. Direct EC omits all of those and instead does all the sensing inside the MCU, using zero external components, even fewer than that of a standard mechanical keyboard (no diodes or sockets). This results in a significantly easier and cheaper to build PCB, while also enabling very low power wireless operation. 
+Conventional EC keyboards use an analog mux, op-amp, and integrating capacitor to scan the EC matrix. Direct EC omits all of those and instead does all the sensing inside the MCU, requiring zero external components, even fewer than that of a standard mechanical keyboard (no diodes or sockets). This makes the PCB significantly easier and cheaper to build, while also enabling very low power wireless operation. 
 
-Caroline was built as a demonstrator for [zmk-direct-ec](https://github.com/carrefinho/zmk-direct-ec) across three XIAO Plus controllers: nRF52840 for low-power BLE, and SAMD21 or RP2040 for wired USB. For how Direct EC works in general, or to design your own Direct EC board, see the [PCB Design Guide](https://github.com/carrefinho/zmk-direct-ec/blob/main/docs/design-guide.md) and [Architecture Guide](https://github.com/carrefinho/zmk-direct-ec/blob/main/docs/architecture.md).
+Caroline was built as a demonstrator for [zmk-direct-ec](https://github.com/carrefinho/zmk-direct-ec). For how Direct EC works in general, or to design your own Direct EC board, see the [Architecture Guide](https://github.com/carrefinho/zmk-direct-ec/blob/main/docs/architecture.md) and [PCB Design Guide](https://github.com/carrefinho/zmk-direct-ec/blob/main/docs/design-guide.md).
 
 ## Files
 
