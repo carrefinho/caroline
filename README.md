@@ -18,7 +18,7 @@ Caroline is a 36-key unibody split electrostatic capacitive (EC) keyboard featur
 - Low-power wireless with nRF52840
     - Over a month of battery life on 100 mAh, a fraction of the power draw of other wireless EC keyboards
     - Idle scan draws under 30µA, always ready to type with no wake-up delay
-- Plate designed for Deskeys (DES) housings
+- Plate options for Topre-compatible aftermarket housings or self-contained Naevies EC switches
 
 ## Direct EC
 
@@ -32,6 +32,7 @@ Caroline was built as a demonstrator for [zmk-direct-ec](https://github.com/carr
 
 - [`caroline-pcb/`](caroline-pcb/): KiCad project
     - [View the PCB on KiCanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2Fcarrefinho%2Fcaroline%2Ftree%2Fmain%2Fcaroline-pcb)
+- [`case/`](case/): STEP files for 3D printing
 - [`ergogen/`](ergogen/): Ergogen config that generates key positions and reference outlines
 - [`tools/`](tools/): helper scripts
     - [`pick_screws.py`](tools/pick_screws.py): picks optimal screw pattern for an even clamp (see [`caroline-pcb/`](caroline-pcb/README.md#screw-holes))
