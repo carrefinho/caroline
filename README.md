@@ -37,7 +37,7 @@ Caroline was built as a demonstrator for [zmk-direct-ec](https://github.com/carr
 - [`tools/`](tools/): helper scripts
     - [`pick_screws.py`](tools/pick_screws.py): picks optimal screw pattern for an even clamp (see [`caroline-pcb/`](caroline-pcb/README.md#screw-holes))
 
-## Build Guide
+## Parts & Build Guide
 
 [Find the Assembly Manual here.](https://carrefinho.pages.dev/caroline-manual/)
 
